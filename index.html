@@ -7,7 +7,7 @@
   <meta name="description" content="Physics PhD candidate (UW) working on machine learning and quantum many-body theory for quantum materials: neural quantum states, mean-field solvers, quantum geometry, and Dirac-material phonon magnetism." />
   <script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20260807" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261210" />
 </head>
 <body id="top">
   <header class="top-bar">
@@ -16,8 +16,8 @@
       <nav class="top-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#talks">Talks</a>
         <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
       </nav>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☾</button>
     </div>
@@ -195,20 +195,10 @@
             </div>
           </div>
 
-          <!-- 03 Data science -->
+          <!-- 03 Condensed matter theory (Cooper pairs + phonon magnetism) -->
           <div class="proj">
             <div class="proj-text">
-              <span class="proj-num">03 · Data science</span>
-              <h3 class="proj-title"><a href="projects/hpc-cost-analytics.html">Predicting HPC Walltime Before Launch</a></h3>
-              <p class="proj-desc">2,127 of my own solver runs turned into a DuckDB warehouse, a leakage-aware cost model, and a calibrated walltime policy: 95%-safe requests at 4.6x headroom instead of a measured 17x blanket cushion. <span class="link-badges">[<a href="https://github.com/wenqin-chen/hpc-cost-analytics" target="_blank" rel="noopener">Code &amp; Data</a>]</span></p>
-            </div>
-            <div class="proj-fig"><img src="assets/figures/hpc-cost-banner.png" alt="Cost distribution of 2,127 solver runs and predicted-versus-actual cost on unseen campaigns from the gradient-boosted model" loading="lazy" /></div>
-          </div>
-
-          <!-- 04 Condensed matter theory (Cooper pairs + phonon magnetism) -->
-          <div class="proj">
-            <div class="proj-text">
-              <span class="proj-num">04 · Condensed matter theory</span>
+              <span class="proj-num">03 · Condensed matter theory</span>
               <h3 class="proj-title"><a href="projects/condensed-matter-theory.html">Quantum Geometry of Superconductivity &amp; Phonon Magnetism</a></h3>
               <p class="proj-desc">Quantum geometry made measurable: three first-author theories on how the shape of electron wavefunctions bounds the size of a Cooper pair and gives phonons in Dirac materials giant magnetic moments. <span class="link-badges">[<a href="https://arxiv.org/abs/2605.03133" target="_blank" rel="noopener">arXiv 2026</a>] [<a href="https://doi.org/10.1103/PhysRevB.111.035126" target="_blank" rel="noopener">PRB 2025</a>] [<a href="https://arxiv.org/abs/2505.09732" target="_blank" rel="noopener">arXiv 2025</a>]</span></p>
             </div>
@@ -218,7 +208,64 @@
             </div>
           </div>
 
+          <!-- 04 Data science -->
+          <div class="proj">
+            <div class="proj-text">
+              <span class="proj-num">04 · Data science</span>
+              <h3 class="proj-title"><a href="projects/hpc-cost-analytics.html">Predicting HPC Walltime Before Launch</a></h3>
+              <p class="proj-desc">2,127 of my own solver runs turned into a DuckDB warehouse, a leakage-aware cost model, and a calibrated walltime policy: 95%-safe requests at 4.6x headroom instead of a measured 17x blanket cushion. <span class="link-badges">[<a href="https://github.com/wenqin-chen/hpc-cost-analytics" target="_blank" rel="noopener">Code &amp; Data</a>]</span></p>
+            </div>
+            <div class="proj-fig"><img src="assets/figures/hpc-cost-banner.png" alt="Cost distribution of 2,127 solver runs and predicted-versus-actual cost on unseen campaigns from the gradient-boosted model" loading="lazy" /></div>
+          </div>
+
         </div>
+      </section>
+
+      <!-- PUBLICATIONS -->
+      <section class="section" id="publications">
+        <h2>Publications</h2>
+        <ul class="pub-list">
+          <li>
+            <div class="pub-title">The Topological Phonon Inverse Faraday Effect in the Dirac Semimetal Cd<sub>3</sub>As<sub>2</sub></div>
+            <div class="pub-authors">Luis M. Martinez*, <span class="me">Wenqin Chen</span>*, Tenzin Norden, Sina Ahadi, Michael T. Pettes, Susanne Stemmer, Di Xiao, Shi-Zeng Lin, Prashant Padmanabhan · under review (2026) · *equal contribution</div>
+          </li>
+          <li>
+            <div class="pub-title">Isotope-Controlled Topological Switching through Quantum Lattice Fluctuations</div>
+            <div class="pub-authors">Jinyu Liu, <span class="me">Wenqin Chen</span>, Dan S. Borgnia, …, Shi-Zeng Lin, Luis A. Jauregui (28 authors) · submitted (2026)</div>
+          </li>
+          <li>
+            <div class="pub-title">Nonadiabatic Theory of Phonon Magnetic Moments in Insulators and Metals</div>
+            <div class="pub-authors">Haoran Chen, <span class="me">Wenqin Chen</span>, Kaijie Yang, Ting Cao, Di Xiao · <a href="https://doi.org/10.1103/2cvc-4nhz" target="_blank" rel="noopener">Phys. Rev. Lett.</a>, accepted (2026) · <a href="https://arxiv.org/abs/2605.06983" target="_blank" rel="noopener">arXiv:2605.06983</a></div>
+          </li>
+          <li>
+            <div class="pub-title">Quantum Geometric Quadrupole of Cooper Pairs</div>
+            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Kaijie Yang, Ting Cao, Shi-Zeng Lin, Jiabin Yu, Di Xiao · <a href="https://arxiv.org/abs/2605.03133" target="_blank" rel="noopener">arXiv:2605.03133</a> (2026)</div>
+          </li>
+          <li>
+            <div class="pub-title">Geometric Origin of Phonon Magnetic Moment in Dirac Materials</div>
+            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Xiao-Wei Zhang, Ting Cao, Shi-Zeng Lin, Di Xiao · <a href="https://doi.org/10.1103/jyxm-6lyd" target="_blank" rel="noopener">Phys. Rev. B 114, 134307</a> (2026)</div>
+          </li>
+          <li>
+            <div class="pub-title">Adiabatic Pumping of Orbital Magnetization by Spin Precession</div>
+            <div class="pub-authors">Yafei Ren, <span class="me">Wenqin Chen</span>, Chong Wang, Ting Cao, Di Xiao · <a href="https://doi.org/10.1103/PhysRevLett.134.176702" target="_blank" rel="noopener">Phys. Rev. Lett. 134, 176702</a> (2025)</div>
+          </li>
+          <li>
+            <div class="pub-title">Gauge theory of giant phonon magnetic moment in doped Dirac semimetals</div>
+            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Xiao-Wei Zhang, Ying Su, Ting Cao, Di Xiao, Shi-Zeng Lin · <a href="https://doi.org/10.1103/PhysRevB.111.035126" target="_blank" rel="noopener">Phys. Rev. B 111, 035126</a> (2025)</div>
+          </li>
+          <li>
+            <div class="pub-title">Non-Abelian statistics of Majorana zero modes in the presence of an Andreev bound state</div>
+            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Jiachen Wang, Yijia Wu, Jie Liu, X. C. Xie · <a href="https://doi.org/10.1103/PhysRevB.105.054507" target="_blank" rel="noopener">Phys. Rev. B 105, 054507</a> (2022)</div>
+          </li>
+          <li>
+            <div class="pub-title">Minimal setup for non-Abelian braiding of Majorana zero modes</div>
+            <div class="pub-authors">Jie Liu, <span class="me">Wenqin Chen</span>, Ming Gong, Yijia Wu, X. C. Xie · <a href="https://doi.org/10.1007/s11433-021-1773-3" target="_blank" rel="noopener">Sci. China Phys. Mech. Astron. 64, 117811</a> (2021)</div>
+          </li>
+          <li>
+            <div class="pub-title">Observation of three-state nematicity in the triangular lattice antiferromagnet Fe<sub>1/3</sub>NbS<sub>2</sub></div>
+            <div class="pub-authors">Arielle Little, Changmin Lee, Caolan John, Spencer Doyle, Eran Maniv, Nityan L. Nair, <span class="me">Wenqin Chen</span>, Dylan Rees, Jörn W. F. Venderbos, Rafael Fernandes, James G. Analytis, Joseph Orenstein · <a href="https://doi.org/10.1038/s41563-020-0681-0" target="_blank" rel="noopener">Nature Materials</a> (2020)</div>
+          </li>
+        </ul>
       </section>
 
       <!-- TALKS -->
@@ -256,53 +303,6 @@
           <li>
             <div class="pub-title">Dynamically Driven Orbital Magnetization Beyond the Adiabatic Limit</div>
             <div class="pub-authors">APS March Meeting, Las Vegas · March 2023</div>
-          </li>
-        </ul>
-      </section>
-
-      <!-- PUBLICATIONS -->
-      <section class="section" id="publications">
-        <h2>Publications</h2>
-        <ul class="pub-list">
-          <li>
-            <div class="pub-title">Isotope-Controlled Topological Switching through Quantum Lattice Fluctuations</div>
-            <div class="pub-authors">Jinyu Liu, <span class="me">Wenqin Chen</span>, Dan S. Borgnia, …, Shi-Zeng Lin, Luis A. Jauregui (28 authors) · submitted (2026)</div>
-          </li>
-          <li>
-            <div class="pub-title">The Topological Phonon Inverse Faraday Effect in the Dirac Semimetal Cd<sub>3</sub>As<sub>2</sub></div>
-            <div class="pub-authors">Luis M. Martinez*, <span class="me">Wenqin Chen</span>*, Tenzin Norden, Sina Ahadi, Michael T. Pettes, Susanne Stemmer, Di Xiao, Shi-Zeng Lin, Prashant Padmanabhan · to be submitted (2026) · *equal contribution</div>
-          </li>
-          <li>
-            <div class="pub-title">Nonadiabatic Theory of Phonon Magnetic Moments in Insulators and Metals</div>
-            <div class="pub-authors">Haoran Chen, <span class="me">Wenqin Chen</span>, Kaijie Yang, Ting Cao, Di Xiao · <a href="https://arxiv.org/abs/2605.06983" target="_blank" rel="noopener">arXiv:2605.06983</a> (2026)</div>
-          </li>
-          <li>
-            <div class="pub-title">Quantum Geometric Quadrupole of Cooper Pairs</div>
-            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Kaijie Yang, Ting Cao, Shi-Zeng Lin, Jiabin Yu, Di Xiao · <a href="https://arxiv.org/abs/2605.03133" target="_blank" rel="noopener">arXiv:2605.03133</a> (2026)</div>
-          </li>
-          <li>
-            <div class="pub-title">Geometric Origin of Phonon Magnetic Moment in Dirac Materials</div>
-            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Xiao-Wei Zhang, Ting Cao, Shi-Zeng Lin, Di Xiao · <a href="https://doi.org/10.1103/jyxm-6lyd" target="_blank" rel="noopener">Phys. Rev. B 114, 134307</a> (2026)</div>
-          </li>
-          <li>
-            <div class="pub-title">Adiabatic Pumping of Orbital Magnetization by Spin Precession</div>
-            <div class="pub-authors">Yafei Ren, <span class="me">Wenqin Chen</span>, Chong Wang, Ting Cao, Di Xiao · <a href="https://doi.org/10.1103/PhysRevLett.134.176702" target="_blank" rel="noopener">Phys. Rev. Lett. 134, 176702</a> (2025)</div>
-          </li>
-          <li>
-            <div class="pub-title">Gauge theory of giant phonon magnetic moment in doped Dirac semimetals</div>
-            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Xiao-Wei Zhang, Ying Su, Ting Cao, Di Xiao, Shi-Zeng Lin · <a href="https://doi.org/10.1103/PhysRevB.111.035126" target="_blank" rel="noopener">Phys. Rev. B 111, 035126</a> (2025)</div>
-          </li>
-          <li>
-            <div class="pub-title">Non-Abelian statistics of Majorana zero modes in the presence of an Andreev bound state</div>
-            <div class="pub-authors"><span class="me">Wenqin Chen</span>, Jiachen Wang, Yijia Wu, Jie Liu, X. C. Xie · <a href="https://doi.org/10.1103/PhysRevB.105.054507" target="_blank" rel="noopener">Phys. Rev. B 105, 054507</a> (2022)</div>
-          </li>
-          <li>
-            <div class="pub-title">Minimal setup for non-Abelian braiding of Majorana zero modes</div>
-            <div class="pub-authors">Jie Liu, <span class="me">Wenqin Chen</span>, Ming Gong, Yijia Wu, X. C. Xie · <a href="https://doi.org/10.1007/s11433-021-1773-3" target="_blank" rel="noopener">Sci. China Phys. Mech. Astron. 64, 117811</a> (2021)</div>
-          </li>
-          <li>
-            <div class="pub-title">Observation of three-state nematicity in the triangular lattice antiferromagnet Fe<sub>1/3</sub>NbS<sub>2</sub></div>
-            <div class="pub-authors">Arielle Little, Changmin Lee, Caolan John, Spencer Doyle, Eran Maniv, Nityan L. Nair, <span class="me">Wenqin Chen</span>, Dylan Rees, Jörn W. F. Venderbos, Rafael Fernandes, James G. Analytis, Joseph Orenstein · <a href="https://doi.org/10.1038/s41563-020-0681-0" target="_blank" rel="noopener">Nature Materials</a> (2020)</div>
           </li>
         </ul>
       </section>
